@@ -6,8 +6,8 @@
 ## The Idea
 
 A human-in-the-loop instruction model where a live instructor (Diego or a
-trained facilitator) complements or replaces the Sage AI instructor for
-specific use cases. Kept separate from the Sage-first design in
+trained facilitator) complements or replaces the Sabia AI instructor for
+specific use cases. Kept separate from the Sabia-first design in
 `~/ai-foundations-lab/` to avoid commingling.
 
 ## Potential Use Cases
@@ -18,11 +18,11 @@ specific use cases. Kept separate from the Sage-first design in
   a live instructor pacing them
 - Enterprise/B2B: a business buying the course for their team wants a human
   facilitator
-- Onboarding edge cases: students who get stuck in ways Sage can't resolve
+- Onboarding edge cases: students who get stuck in ways Sabia can't resolve
 
 ## Open Questions
 
-- Does the live instructor replace Sage or run alongside Sage?
+- Does the live instructor replace Sabia or run alongside Sabia?
 - Is this a separate product or a tier of the main course?
 - What does "live" mean — synchronous video, async review, or something else?
 - Who can be trained to deliver this? Can Diego train other instructors?
@@ -31,5 +31,5 @@ specific use cases. Kept separate from the Sage-first design in
 ## Design Constraint
 
 Any live instructor model should use the same course structure and lab
-content as the Sage-guided version. The instructor is a delivery variation,
+content as the Sabia-guided version. The instructor is a delivery variation,
 not a different course.
