@@ -17,7 +17,7 @@ for possible future development.
 **Concepts under consideration:**
 
 - **Live instructor model** — a human-in-the-loop design where a live
-  instructor (Diego or someone else) complements or replaces the Sabia
+  instructor (the user or someone else) complements or replaces the Sabia
   AI instructor in specific use cases. May run as a parallel track to
   the self-guided Sabia course, or as a premium tier. Not a replacement
   for Sabia — a separate offering.
@@ -33,7 +33,7 @@ reviewed and intentionally imported — not blended in organically.
 
 ## Standing Rules
 
-- Verify work before committing: run it, render it, or otherwise confirm the actual result before offering it for commit — precondition for asking, not a substitute for Diego's sign-off. See `~/OVERSEER-MANUAL.md` → "Verify Before Committing" (2026-07-22).
-- No file deletions without explicit instruction from Diego
+- Verify work before committing: run it, render it, or otherwise confirm the actual result before offering it for commit — precondition for asking, not a substitute for the user's sign-off. See `~/OVERSEER-MANUAL.md` → "Verify Before Committing" (2026-07-22).
+- No file deletions without explicit instruction from the user
 - No permanent changes without confirmation
 - Advise first — these are design explorations, not implementation plans
